@@ -4,3 +4,5 @@ scikit-learn
 mlflow
 streamlit
 dvc
+openpyxl
+xlrd
