@@ -2,6 +2,11 @@
 data/raw/
 data/processed/
 
+# Mlflow files
+mlruns/
+mlflow.db
+*.db
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
